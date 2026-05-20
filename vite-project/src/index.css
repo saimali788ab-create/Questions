@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:"Poppins";
+  list-style: none;
+}
+
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #29353c;
+  color: #ccc;
+}
+.card-container{
+  background-color: #44576d;
+ padding: 24px 30px;
+ border-radius: 8px;
+ width: 500px;
+}
+
+.card-container .header{
+    margin-bottom: 20px;
+}
+
+.card-container .header h1 {
+   font-size: 24px;
+}
+.card-container .header p {
+  font-size: 17px;
+  letter-spacing: 1px;
+  color: #dfebf6;
+  margin: 4px;
+}
+
+.card-container .questions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-container .questions li{
+  background-color:  #5f7888;
+  padding: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button{
+  margin-top: 20px;
+  padding: 14px 22px;
+  border: transparent;
+  border-radius: 8px;
+  background-color: #29353c;
+  color: #dfebf6;
+  cursor: pointer;
+}
+
+.correct{
+  border: 1px solid #17c48a;
+  color: #17c48a;
+}
+
+.incorrect{
+  border: 1px solid tomato;
+  color: tomato;
+}
